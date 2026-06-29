@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#111827"/>
+  <rect x="84" y="84" width="1032" height="462" rx="34" fill="#1f2937" stroke="#374151" stroke-width="4"/>
+  <text x="126" y="196" fill="#f9fafb" font-family="Arial, sans-serif" font-size="70" font-weight="700">security-headers-doctor</text>
+  <text x="126" y="292" fill="#fca5a5" font-family="Arial, sans-serif" font-size="40">Audit HTTP security headers before launch</text>
+  <text x="126" y="402" fill="#d1d5db" font-family="monospace" font-size="34">curl -I site | npx security-headers-doctor -</text>
+  <text x="126" y="478" fill="#94a3b8" font-family="monospace" font-size="28">CSP · HSTS · nosniff · referrer-policy</text>
+</svg>

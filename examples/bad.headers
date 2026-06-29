@@ -1,0 +1,5 @@
+HTTP/2 200
+Content-Security-Policy: default-src * 'unsafe-inline'
+X-Content-Type-Options: sniff
+Server: nginx/1.2.3
+X-Powered-By: Express

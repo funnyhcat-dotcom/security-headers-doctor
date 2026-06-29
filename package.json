@@ -1,0 +1,21 @@
+{
+  "name": "security-headers-doctor",
+  "version": "0.1.0",
+  "description": "Audit HTTP security headers from a headers file, JSON, or curl output.",
+  "type": "module",
+  "bin": {
+    "security-headers-doctor": "bin/security-headers-doctor.js",
+    "headers-doctor": "bin/security-headers-doctor.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/security-headers-doctor.js --help && node bin/security-headers-doctor.js examples/good.headers && node bin/security-headers-doctor.js examples/bad.headers --format json > /tmp/security-headers-doctor.json && node -e \"JSON.parse(require('fs').readFileSync('/tmp/security-headers-doctor.json','utf8'))\""
+  },
+  "keywords": ["security-headers", "http", "headers", "csp", "hsts", "cli", "developer-tools", "security"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/security-headers-doctor.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/security-headers-doctor/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/security-headers-doctor#readme"
+}
